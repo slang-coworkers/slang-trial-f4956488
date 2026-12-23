@@ -238,6 +238,9 @@ void printDiagnosticArg(StringBuilder& sb, ASTNodeType nodeType)
     case ASTNodeType::ClassDecl:
         sb << "class";
         break;
+    case ASTNodeType::HLSLClassDecl:
+        sb << "class";
+        break;
     case ASTNodeType::GLSLInterfaceBlockDecl:
         sb << "GLSL interface block";
         break;
