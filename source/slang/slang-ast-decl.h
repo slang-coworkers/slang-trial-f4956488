@@ -456,6 +456,18 @@ class StructDecl : public AggTypeDecl
     Slang::HashSet<VarDeclBase*> m_membersVisibleInCtor;
 };
 
+/// An HLSL `class` declaration.
+///
+/// HLSL `class` declares a value type, like `struct`, while a Slang `class`
+/// (`ClassDecl`) declares a reference type. The distinct node records the
+/// construct the programmer wrote, while the struct checking and lowering
+/// apply through inheritance.
+FIDDLE()
+class HLSLClassDecl : public StructDecl
+{
+    FIDDLE(...)
+};
+
 FIDDLE()
 class SynthesizedStructDecl : public AggTypeDecl
 {
